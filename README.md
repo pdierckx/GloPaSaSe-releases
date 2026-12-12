@@ -18,6 +18,9 @@ data. Installed copies check for new versions themselves (Settings → Updates).
 **Needed:** Windows 10 or 11 and the 64-bit [VLC media player](https://www.videolan.org/vlc/)
 in its standard folder. The setup warns when VLC is missing.
 
+On the first start a welcome page asks for your provider's login and the countries you want,
+then builds your playlists (about 5 minutes).
+
 ## Features
 
 **Watching**
