@@ -80,3 +80,14 @@ then builds your playlists (about 5 minutes).
   problem.
 - The playlists your provider sends contain your login in every stream address (that is how
   Xtream Codes works); the player never shows or logs them.
+
+## Disclaimer
+
+GloPaSaSe is a media player only. It does not provide, host or sell any channels, films,
+series or other content, and it is not affiliated with any IPTV provider. You need your own
+subscription from a provider, and you are responsible for making sure that subscription and
+your use of it are legal where you live. Use it only with content you have the right to watch.
+
+The software is released under the MIT License and provided "as is", without warranty of
+any kind; the author is not liable for any damage or loss from its use. VLC is a trademark
+of VideoLAN; this project is not affiliated with VideoLAN.
